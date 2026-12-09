@@ -1,0 +1,8 @@
+{
+  "name": "Pacemaker Interrogation Analyzer",
+  "description": "Rule-based analysis grounded in a reference knowledge base with AI-assisted report extraction and clinical decision support for cardiac implantable electronic devices.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
